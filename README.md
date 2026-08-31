@@ -1,3 +1,5 @@
+
+
 # Kangaroo Discord Bot 🦘
 Bringing the next generation of crypto to the masses.
 
@@ -55,6 +57,8 @@ $ npm install
 ```
 
 ## Testing
+
+Set the `TEST_PRIVATE_KEY` environment variable and run:
 
 ```bash
 $ cd app
